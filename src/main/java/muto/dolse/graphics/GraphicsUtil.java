@@ -20,6 +20,8 @@ public class GraphicsUtil {
     }
 
     public void drawScreen() throws IOException, InterruptedException {
+        logger.log(Level.FINE, "Executed GraphicsUtil.drawScreen()");
+
         screen.refresh();
         Thread.sleep(30);
         screen.clear();
