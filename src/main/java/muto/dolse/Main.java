@@ -27,7 +27,7 @@ public class Main {
             logger.log(Level.INFO, "Initialized correctly!");
 
             // Startup
-            Startup startup = new Startup(screen, controller, graphicsUtil);
+            Startup startup = new Startup(controller, graphicsUtil);
             startup.execute();
 
             screen.close();

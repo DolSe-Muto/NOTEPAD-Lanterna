@@ -6,6 +6,7 @@ import com.googlecode.lanterna.TextColor;
 import com.googlecode.lanterna.TerminalPosition;
 import java.util.logging.Logger;
 import java.util.logging.Level;
+import java.io.IOException;
 
 public class GraphicsUtil {
     private static final Logger logger = Logger.getLogger(GraphicsUtil.class.getName());
@@ -16,6 +17,12 @@ public class GraphicsUtil {
         this.screen = screen;
         this.graphics = graphics;
         this.config = config;
+    }
+
+    public void drawScreen() throws IOException, InterruptedException {
+        screen.refresh();
+        Thread.sleep(30);
+        screen.clear();
     }
 
     public void drawTitle() {
